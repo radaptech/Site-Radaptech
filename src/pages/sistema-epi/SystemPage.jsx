@@ -1,5 +1,6 @@
 import { useEffect } from 'react';
 import HeroSystem from './HeroSystem';
+import Video from './Video';
 import Problems from './Problems';
 import ComoFunciona from './ComoFunciona';
 import Dashboard from './Dashboard';
@@ -21,6 +22,7 @@ const SystemPage = () => {
   return (
     <>
       <HeroSystem />
+      <Video />
       <Problems />
       <ComoFunciona />
       <Dashboard />
