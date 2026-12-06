@@ -22,10 +22,25 @@ const SystemPage = () => {
   return (
     <>
       <HeroSystem />
-      <Video />
+      <Video
+        arquivo="sgepi-visao-geral"
+        titulo="Veja o SGEPI funcionando em pouco mais de um minuto."
+        texto="Do cadastro do EPI pelo número do CA até a ficha em PDF, passando pela entrega com assinatura do trabalhador."
+        duracao="1:20"
+        duracaoFalada="1 minuto e 20 segundos"
+      />
       <Problems />
       <ComoFunciona />
       <Dashboard />
+      <Video
+        id="video-estoque"
+        arquivo="sgepi-estoque-lote-ca"
+        titulo="EPI com CA vencido não sai do almoxarifado."
+        texto="Entrada pela nota fiscal com lote e validade, a entrega saindo sempre do lote que vence primeiro e o bloqueio automático do EPI com CA vencido."
+        duracao="1:43"
+        duracaoFalada="1 minuto e 43 segundos"
+        fundo="bg-white"
+      />
       <Benefits />
       <Mobile />
       <FAQ />
