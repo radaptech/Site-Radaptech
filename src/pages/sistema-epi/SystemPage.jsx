@@ -59,6 +59,14 @@ const SystemPage = () => {
         duracaoFalada="1 minuto e 12 segundos"
         fundo="bg-white"
       />
+      <Video
+        id="video-ficha"
+        arquivo="sgepi-ficha-pdf"
+        titulo="A ficha de EPI pronta para a fiscalização."
+        texto="Onde achar a ficha de cada entrega, o que ela traz (dados do trabalhador, EPIs com CA, termo da NR-6 e assinatura) e por que ela protege a empresa."
+        duracao="1:23"
+        duracaoFalada="1 minuto e 23 segundos"
+      />
       <Mobile />
       <FAQ />
       <CTA />
