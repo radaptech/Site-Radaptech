@@ -1,5 +1,5 @@
 import Logo from './Logo'
-import { MessageCircle } from 'lucide-react'
+import { MessageCircle, Search } from 'lucide-react'
 import { WHATSAPP_CONTATOS } from '../contato'
 
 function Footer() {
@@ -8,6 +8,13 @@ function Footer() {
       <div className="mx-auto flex max-w-7xl flex-col items-start gap-6 px-4 sm:px-6 md:flex-row md:items-center md:justify-between lg:px-8">
         <Logo />
         <div className="flex flex-col gap-2 sm:flex-row sm:gap-6">
+          <a
+            href="https://ca.radaptech.com.br/ca"
+            className="foco foco-claro inline-flex items-center gap-2 transition-colors hover:text-white"
+          >
+            <Search className="h-4 w-4 text-ciano" aria-hidden="true" />
+            Consulta de CA grátis
+          </a>
           {WHATSAPP_CONTATOS.map(({ nome, exibicao, link }) => (
             <a
               key={nome}

@@ -17,6 +17,7 @@ const linksEpi = [
   { label: 'Como funciona', href: '#como-funciona' },
   { label: 'Para quem', href: '#beneficios' },
   { label: 'Dúvidas', href: '#duvidas' },
+  { label: 'Consultar CA', href: 'https://ca.radaptech.com.br/ca' },
 ]
 
 const foco = 'foco foco-claro rounded-sm'
