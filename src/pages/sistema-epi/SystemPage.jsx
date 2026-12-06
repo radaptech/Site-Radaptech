@@ -34,7 +34,7 @@ const SystemPage = () => {
       <Dashboard />
       <Video
         id="video-painel"
-        arquivo="sgepi-painel-alertas"
+        arquivo="sgepi-painel"
         titulo="Quanto custa o EPI da sua empresa, e quem está sem ele."
         texto="Custo por mês e por departamento, funcionário sem o kit da função, CA vencendo, troca periódica atrasada e estoque no mínimo, tudo na primeira tela."
         duracao="1:16"
