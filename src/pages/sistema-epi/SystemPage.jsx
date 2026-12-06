@@ -50,6 +50,15 @@ const SystemPage = () => {
         fundo="bg-white"
       />
       <Benefits />
+      <Video
+        id="video-entrega"
+        arquivo="sgepi-entrega-assinatura"
+        titulo="A entrega de EPI assinada com o dedo, sem papel."
+        texto="O kit da função sugerido na tela, o saldo de cada tamanho, a assinatura do trabalhador no celular ou no tablet e o registro com data, itens e lote."
+        duracao="1:12"
+        duracaoFalada="1 minuto e 12 segundos"
+        fundo="bg-white"
+      />
       <Mobile />
       <FAQ />
       <CTA />
