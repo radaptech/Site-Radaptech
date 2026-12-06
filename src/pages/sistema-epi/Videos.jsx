@@ -5,6 +5,7 @@ import SectionTitle from '../../components/SectionTitle';
 // Os vídeos de cada parte do sistema numa grade; o clique abre o vídeo numa janela (<dialog>) por cima da página.
 // arquivo: nome em public/videos (mp4 e jpg, gravados em e2e/videos no repositório do SGEPI).
 const videos = [
+  { arquivo: 'sgepi-cadastro-ca', titulo: 'O EPI cadastrado pelo número do CA', duracao: '1:20', falada: '1 minuto e 20 segundos' },
   { arquivo: 'sgepi-entrega-assinatura', titulo: 'A entrega assinada com o dedo, sem papel', duracao: '1:12', falada: '1 minuto e 12 segundos' },
   { arquivo: 'sgepi-ficha-pdf', titulo: 'A ficha de EPI pronta para a fiscalização', duracao: '1:23', falada: '1 minuto e 23 segundos' },
   { arquivo: 'sgepi-estoque-lote-ca', titulo: 'EPI com CA vencido não sai do almoxarifado', duracao: '1:43', falada: '1 minuto e 43 segundos' },
@@ -25,9 +26,9 @@ const Videos = () => {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <SectionTitle
           title="Veja cada parte em detalhe."
-          text="Vídeos curtos, gravados no próprio sistema, de cada etapa: da entrega assinada ao painel de custos."
+          text="Vídeos curtos, gravados no próprio sistema, de cada etapa: do cadastro pelo CA ao painel de custos."
         />
-        <ul className="mt-12 grid gap-8 sm:grid-cols-2">
+        <ul className="mt-12 grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
           {videos.map((v) => (
             <li key={v.arquivo}>
               <button
