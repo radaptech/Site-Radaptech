@@ -93,6 +93,10 @@ export const faqData = [
   },
   {
     question: 'Quantos colaboradores posso cadastrar?',
-    answer: 'Depende do plano contratado. Fale com a gente na demonstração para escolher o plano certo.',
+    answer: 'Depende do plano contratado. Durante o teste grátis a gente ajuda você a escolher o plano certo.',
+  },
+  {
+    question: 'Como funciona o teste grátis?',
+    answer: 'Você chama a gente no WhatsApp, liberamos o acesso da sua empresa e você usa o SGEPI por 14 dias com os seus EPIs e colaboradores. Não pedimos cartão: se não contratar, o acesso é encerrado e nada é cobrado.',
   },
 ];

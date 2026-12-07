@@ -1,5 +1,5 @@
-import { ArrowRight, CalendarCheck } from 'lucide-react';
-import { WHATSAPP_DEMO_EPI } from '../../contato';
+import { ArrowRight, Rocket } from 'lucide-react';
+import { WHATSAPP_TESTE_EPI } from '../../contato';
 import CodigoBarras from '../../components/CodigoBarras';
 import { botaoPrimario, linkSeta } from '../../components/botoes';
 
@@ -32,9 +32,9 @@ export default function HeroSystem() {
           </p>
 
           <div className="mt-9 flex flex-col items-start gap-6 sm:flex-row sm:items-center">
-            <a href={WHATSAPP_DEMO_EPI} target="_blank" rel="noopener noreferrer" className={botaoPrimario}>
-              <CalendarCheck className="h-5 w-5" aria-hidden="true" />
-              Agendar demonstração
+            <a href={WHATSAPP_TESTE_EPI} target="_blank" rel="noopener noreferrer" className={botaoPrimario}>
+              <Rocket className="h-5 w-5" aria-hidden="true" />
+              Testar grátis por 14 dias
             </a>
             <a href="#como-funciona" className={linkSeta}>
               Ver como funciona a entrega

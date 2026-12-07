@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { useLocation, Link } from 'react-router-dom'
 import { Menu, X } from 'lucide-react'
 import Logo from './Logo'
-import { WHATSAPP_CONTATO, WHATSAPP_DEMO_EPI } from '../contato'
+import { WHATSAPP_CONTATO, WHATSAPP_TESTE_EPI } from '../contato'
 
 const linksHome = [
   { label: 'Sobre', href: '#sobre' },
@@ -29,7 +29,7 @@ function Header() {
   const links = isHomePage ? linksHome : linksEpi
   const cta = isHomePage
     ? { label: 'Fale conosco', href: WHATSAPP_CONTATO }
-    : { label: 'Agendar demonstração', href: WHATSAPP_DEMO_EPI }
+    : { label: 'Teste grátis', href: WHATSAPP_TESTE_EPI }
   const ctaAttrs = { target: '_blank', rel: 'noopener noreferrer' }
 
   return (
