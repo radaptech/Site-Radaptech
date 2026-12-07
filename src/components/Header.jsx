@@ -16,6 +16,7 @@ const linksEpi = [
   { label: 'O problema', href: '#problema' },
   { label: 'Como funciona', href: '#como-funciona' },
   { label: 'Para quem', href: '#beneficios' },
+  { label: 'Planos', href: '#planos' },
   { label: 'Dúvidas', href: '#duvidas' },
   { label: 'Consultar CA', href: 'https://ca.radaptech.com.br/ca' },
 ]

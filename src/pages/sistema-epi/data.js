@@ -93,10 +93,19 @@ export const faqData = [
   },
   {
     question: 'Quantos colaboradores posso cadastrar?',
-    answer: 'Depende do plano contratado. Durante o teste grátis a gente ajuda você a escolher o plano certo.',
+    answer: 'Até 30 no Essencial, 100 no Profissional e 300 no Empresa. Acima disso, o preço é sob consulta. Durante o teste grátis a gente ajuda você a escolher o plano certo.',
   },
   {
     question: 'Como funciona o teste grátis?',
     answer: 'Você chama a gente no WhatsApp, liberamos o acesso da sua empresa e você usa o SGEPI por 14 dias com os seus EPIs e colaboradores. Não pedimos cartão: se não contratar, o acesso é encerrado e nada é cobrado.',
   },
+];
+
+// Preço de fundador: atualizar à mão a cada empresa que fechar (0 esconde a oferta)
+export const vagasFundador = 10;
+
+export const planosData = [
+  { nome: 'Essencial', preco: 79, fundador: 47, itens: ['Até 30 colaboradores', '3 usuários', '1 unidade'] },
+  { nome: 'Profissional', preco: 149, fundador: 89, itens: ['Até 100 colaboradores', '10 usuários', '1 unidade'], destaque: true },
+  { nome: 'Empresa', preco: 299, fundador: 179, itens: ['Até 300 colaboradores', 'Usuários ilimitados', 'Até 5 unidades'] },
 ];

@@ -7,6 +7,7 @@ import ComoFunciona from './ComoFunciona';
 import Dashboard from './Dashboard';
 import Benefits from './Benefits';
 import Mobile from './Mobile';
+import Planos from './Planos';
 import FAQ from './FAQ';
 import CTA from './CTA';
 
@@ -36,6 +37,7 @@ const SystemPage = () => {
       <Benefits />
       <Videos />
       <Mobile />
+      <Planos />
       <FAQ />
       <CTA />
     </>
