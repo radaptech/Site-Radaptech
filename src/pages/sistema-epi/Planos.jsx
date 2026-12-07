@@ -15,7 +15,7 @@ const Planos = () => (
       {vagasFundador > 0 && (
         <p className="fita mt-10 rounded-[3px] px-5 py-4 leading-relaxed text-white">
           <strong>Preço de fundador:</strong> as 10 primeiras empresas pagam 40% a menos nos primeiros 12 meses, em troca
-          de um depoimento sobre o SGEPI. <strong>Restam {vagasFundador} de 10 vagas.</strong>
+          de um depoimento sobre o SGEPI.
         </p>
       )}
 

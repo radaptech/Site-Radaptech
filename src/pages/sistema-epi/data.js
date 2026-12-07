@@ -101,7 +101,7 @@ export const faqData = [
   },
 ];
 
-// Preço de fundador: atualizar à mão a cada empresa que fechar (0 esconde a oferta)
+// Preço de fundador: vagas que ainda restam (0 esconde a oferta)
 export const vagasFundador = 10;
 
 export const planosData = [
