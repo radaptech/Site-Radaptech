@@ -24,9 +24,11 @@ const foco = 'foco foco-claro rounded-sm'
 
 function Header() {
   const [isOpen, setIsOpen] = useState(false)
-  const isHomePage = useLocation().pathname === '/'
+  const { pathname } = useLocation()
+  const isHomePage = pathname === '/'
 
-  const links = isHomePage ? linksHome : linksEpi
+  // Privacidade e termos não têm seções para as âncoras
+  const links = isHomePage ? linksHome : pathname === '/sistema-epi' ? linksEpi : []
   const cta = isHomePage
     ? { label: 'Fale conosco', href: WHATSAPP_CONTATO }
     : { label: 'Teste grátis', href: WHATSAPP_TESTE_EPI }

@@ -10,6 +10,7 @@ import Contact from './pages/home/Contact';
 import Footer from './components/Footer';
 import BackToTop from './components/BackToTop';
 import SystemPage from './pages/sistema-epi/SystemPage';
+import { Privacidade, Termos } from './pages/Legal';
 
 function App() {
   return (
@@ -35,6 +36,8 @@ function App() {
             />
 
             <Route path="/sistema-epi" element={<SystemPage />} />
+            <Route path="/privacidade" element={<Privacidade />} />
+            <Route path="/termos" element={<Termos />} />
           </Routes>
 
           <Footer />

@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom'
 import Logo from './Logo'
 import { MessageCircle, Search } from 'lucide-react'
 import { WHATSAPP_CONTATOS } from '../contato'
@@ -28,7 +29,13 @@ function Footer() {
             </a>
           ))}
         </div>
-        <p>© {new Date().getFullYear()} RadapTech</p>
+        <div className="flex flex-col gap-2 md:pr-16">
+          <p>© {new Date().getFullYear()} RadapTech</p>
+          <p className="flex gap-4">
+            <Link to="/privacidade" className="foco foco-claro transition-colors hover:text-white">Privacidade</Link>
+            <Link to="/termos" className="foco foco-claro transition-colors hover:text-white">Termos de uso</Link>
+          </p>
+        </div>
       </div>
     </footer>
   )
