@@ -10,7 +10,7 @@ createRoot(document.getElementById('root')).render(
 )
 
 // Google Analytics 4: vazio = desligado. A troca de página do React o GA4 já mede sozinho (histórico do navegador).
-const GA_ID = ''
+const GA_ID = 'G-CXC85CKNKT'
 if (GA_ID) {
   const s = document.createElement('script')
   s.async = true
